@@ -1,2 +1,2 @@
 # LetsLearnPython
-pithion gongbu (파이썬 공부)
+python gongbu (파이썬 공부)
